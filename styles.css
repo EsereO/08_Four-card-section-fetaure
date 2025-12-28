@@ -1,0 +1,118 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1440px;
+    margin: auto;
+}
+
+/* general typography */
+h1 {
+    text-align: center;
+    color: #4c4e61;
+    font-weight: 600;
+    max-width: 55ch;
+    margin: 3rem auto 1rem auto;
+}
+
+.light-txt {
+    font-weight: 200;
+    color: #697077;
+}
+
+.sub-heading {
+font-size: 15px;
+color: #697077;
+max-width: 55ch;
+text-align:center;
+margin: 0 auto;
+line-height: 1.6;
+}
+
+/* grid-container */
+/* mobile first styles */
+.card__container {
+   display: grid;
+   grid-template-columns: 1fr;
+   gap: 2rem;
+   margin-top: 3rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: -1px 4px 12px 0px rgba(105,112,119,0.75);
+    overflow: hidden;
+}
+
+.stripe {
+    height: 5px;
+    width: 100%;
+}
+
+.cyan {
+    background-color: #45d3d3;
+}
+
+.red {
+    background-color: #ea5353;
+}
+
+.orange {
+    background-color: #fcaf4a;
+}
+
+.blue {
+    background-color: #549ef2;
+}
+
+/* card-content layout */
+.card__content-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card__image-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+h3 {
+    font-weight: 600;
+    color: #697077;
+    padding-bottom: 8px;
+    letter-spacing: .5px;
+}
+
+.card_text {
+    font-size: 15px;
+    color: #697077;
+}
+
+
+
+/* media queries */
+@media (min-width: 850px) {
+    .card__container {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+    }
+
+    .column-flex {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+}
